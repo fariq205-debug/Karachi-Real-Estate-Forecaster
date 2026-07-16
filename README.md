@@ -39,7 +39,5 @@ The model is trained on real-world listings across **12 prime sectors** in Karac
 *   **Interactive Command Line:** A user-friendly CLI menu with auto-matching suggestions for typed-in areas.
 *   **Exploratory Data Analysis:** Instantly pops up correlation heatmaps and price distribution scatter plots.
 
----
-
 our-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
    cd your-repo-name
